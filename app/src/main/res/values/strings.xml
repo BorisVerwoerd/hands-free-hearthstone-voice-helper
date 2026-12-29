@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Hearthstone Voice</string>
+    <string name="hands_description">Shows number labels over Hearthstone and makes the taps and drags you ask for by voice. It only acts while Hearthstone is on screen.</string>
+</resources>

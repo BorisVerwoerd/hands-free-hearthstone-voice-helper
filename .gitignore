@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+*.keystore
+app/src/main/assets/model-en-us/
+.kotlin/
+signing.properties
+*.jks
+.env*
+*.apk
+*.zip
